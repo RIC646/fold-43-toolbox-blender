@@ -1,0 +1,765 @@
+﻿object,type,collections,parent,native stack,constraints,materials
+01.Chest,CAMERA,11    Proof views,,,,
+02.Deployed,CAMERA,11    Proof views,,,,
+03.Steps,CAMERA,11    Proof views,,,,
+04.Driver,CAMERA,11    Proof views,,,,
+05.Link,CAMERA,11    Proof views,,,,
+Arm.F1.L.0,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F1.L.1,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F1.R.0,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F1.R.1,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F2.L.0,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F2.L.1,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F2.R.0,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.F2.R.1,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N1.L.0,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N1.L.1,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N1.R.0,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N1.R.1,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N2.L.0,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N2.L.1,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N2.R.0,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Arm.N2.R.1,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Axle end.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Axle end.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Axle plug.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Axle plug.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Backdrop,MESH,10    Atelier,,,,17   /   warm seamless
+Backing.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Backing.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Badge,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Band,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Band.001,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Band.002,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Band.003,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Bank.F1,EMPTY,03 • F1   /   lower carrier,CHASSIS,,,
+Bank.F2,EMPTY,03 • F2   /   top carrier,CHASSIS,,,
+Bank.N1,EMPTY,02 • N1   /   lower carrier,CHASSIS,,,
+Bank.N2,EMPTY,02 • N2   /   top carrier,CHASSIS,,,
+Beech grip,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Bench.1,EMPTY,07    Bench drivers,Bank.N2,,,
+Bench.1.Rail,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.001,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.002,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.003,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.004,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.005,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.006,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.1.Rail.007,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2,EMPTY,07    Bench drivers,Bank.N2,,,
+Bench.2.Rail,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.001,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.002,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.003,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.004,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.005,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.006,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.2.Rail.007,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3,EMPTY,07    Bench drivers,Bank.N2,,,
+Bench.3.Rail,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.001,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.002,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.003,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.004,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.005,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.006,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bench.3.Rail.007,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Bend.0,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bend.1,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bend.2,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bend.3,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bend.4,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bend.5,CURVE,07    Bench drivers,Bank.N2,,,05   /   brushed stainless
+Bent tab,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.001,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.002,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.003,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.004,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.005,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.006,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.007,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.008,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.009,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.010,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bent tab.011,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Bit collar,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.001,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.002,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.003,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.004,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.005,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.006,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.007,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.008,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.009,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.010,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.011,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.012,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.013,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.014,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.015,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.016,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.017,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.018,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.019,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.020,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.021,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Bit collar.022,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Bit collar.023,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Body shank,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.001,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.002,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.003,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.004,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.005,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.006,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.007,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.008,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.009,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.010,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.011,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Body shank.012,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.013,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.014,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.015,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.016,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.017,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.018,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.019,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.020,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.021,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.022,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Body shank.023,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Bridge axle,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Button.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Button.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+CHASSIS,EMPTY,01    Fixed tool well,,,,
+Cap strap,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.001,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.002,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.003,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.004,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.005,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.006,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cap strap.007,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Carpenter pencil,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Carpenter pencil.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,15   /   measuring tools
+Catch back,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Catch back.001,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Catch lip,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Catch lip.001,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Catch rivet,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Catch rivet.001,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Catch rivet.002,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Catch rivet.003,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Cedar tip,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Cedar tip.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Cheek foot.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cheek foot.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Cheek.Base.L,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Cheek.Base.R,MESH,01    Fixed tool well,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Cheek.F1.L,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.F1.R,MESH,03 • F1   /   lower carrier,Bank.F1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.F2.L,MESH,03 • F2   /   top carrier,Bank.F2,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.F2.R,MESH,03 • F2   /   top carrier,Bank.F2,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.N1.L,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.N1.R,MESH,02 • N1   /   lower carrier,Bank.N1,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.N2.L,MESH,02 • N2   /   top carrier,Bank.N2,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cheek.N2.R,MESH,02 • N2   /   top carrier,Bank.N2,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Clip rail,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Clip.10,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.11,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.12,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.13,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Clip.14,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.15,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.16,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.7,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.8,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Clip.9,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Code.10,MESH,06    7–16   /   hollow sockets,Socket.10,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.11,MESH,06    7–16   /   hollow sockets,Socket.11,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.12,MESH,06    7–16   /   hollow sockets,Socket.12,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.13,MESH,06    7–16   /   hollow sockets,Socket.13,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Code.14,MESH,06    7–16   /   hollow sockets,Socket.14,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.15,MESH,06    7–16   /   hollow sockets,Socket.15,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.16,MESH,06    7–16   /   hollow sockets,Socket.16,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.7,MESH,06    7–16   /   hollow sockets,Socket.7,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.8,MESH,06    7–16   /   hollow sockets,Socket.8,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Code.9,MESH,06    7–16   /   hollow sockets,Socket.9,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Coil,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.001,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.002,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.003,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.004,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.005,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.006,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.007,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.008,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.009,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.010,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Coil.011,CURVE,08    Small parts,Bank.N1,,,06   /   socket chrome
+Cover sheet.F,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cover sheet.N,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Cover.F,EMPTY,04 • F2   /   flip lid,Bank.F2,,,
+Cover.N,EMPTY,04 • N2   /   flip lid,Bank.N2,,,
+Cradle.Bench.002,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cradle.Bench.003,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cradle.Bench.004,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cradle.Bench.1,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cradle.Bench.2,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cradle.Bench.3,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Cruciform,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Cruciform.001,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Deck.Base,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Deck.F1,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Deck.F2,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Deck.N1,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Deck.N2,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Driver block,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Driver block.001,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Extension,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Ferrule.-1,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Ferrule.1,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Ferrule.Bench.1,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Ferrule.Bench.2,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Ferrule.Bench.3,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Fine band.001,MESH,06    7–16   /   hollow sockets,Socket.7,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.002,MESH,06    7–16   /   hollow sockets,Socket.8,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.003,MESH,06    7–16   /   hollow sockets,Socket.9,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.004,MESH,06    7–16   /   hollow sockets,Socket.10,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.005,MESH,06    7–16   /   hollow sockets,Socket.11,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.006,MESH,06    7–16   /   hollow sockets,Socket.12,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.014,MESH,06    7–16   /   hollow sockets,Socket.13,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.015,MESH,06    7–16   /   hollow sockets,Socket.14,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.016,MESH,06    7–16   /   hollow sockets,Socket.15,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.017,MESH,06    7–16   /   hollow sockets,Socket.16,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.10,MESH,06    7–16   /   hollow sockets,Socket.10,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.11,MESH,06    7–16   /   hollow sockets,Socket.11,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.12,MESH,06    7–16   /   hollow sockets,Socket.12,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.13,MESH,06    7–16   /   hollow sockets,Socket.13,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.14,MESH,06    7–16   /   hollow sockets,Socket.14,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.15,MESH,06    7–16   /   hollow sockets,Socket.15,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.16,MESH,06    7–16   /   hollow sockets,Socket.16,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.7,MESH,06    7–16   /   hollow sockets,Socket.7,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.8,MESH,06    7–16   /   hollow sockets,Socket.8,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Fine band.9,MESH,06    7–16   /   hollow sockets,Socket.9,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Flat blade,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Flute.F1.L.0,MESH,01    Fixed tool well,Arm.F1.L.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F1.L.1,MESH,01    Fixed tool well,Arm.F1.L.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F1.R.0,MESH,01    Fixed tool well,Arm.F1.R.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F1.R.1,MESH,01    Fixed tool well,Arm.F1.R.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F2.L.0,MESH,03 • F1   /   lower carrier,Arm.F2.L.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F2.L.1,MESH,03 • F1   /   lower carrier,Arm.F2.L.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F2.R.0,MESH,03 • F1   /   lower carrier,Arm.F2.R.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.F2.R.1,MESH,03 • F1   /   lower carrier,Arm.F2.R.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N1.L.0,MESH,01    Fixed tool well,Arm.N1.L.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N1.L.1,MESH,01    Fixed tool well,Arm.N1.L.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N1.R.0,MESH,01    Fixed tool well,Arm.N1.R.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N1.R.1,MESH,01    Fixed tool well,Arm.N1.R.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N2.L.0,MESH,02 • N1   /   lower carrier,Arm.N2.L.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N2.L.1,MESH,02 • N1   /   lower carrier,Arm.N2.L.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N2.R.0,MESH,02 • N1   /   lower carrier,Arm.N2.R.0,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Flute.N2.R.1,MESH,02 • N1   /   lower carrier,Arm.N2.R.1,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Fluting.Base.L,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fluting.Base.L.001,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fluting.Base.R,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fluting.Base.R.001,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.Base.L,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Fold.Base.R,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Fold.F1.L,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.F1.R,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.F2.L,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.F2.R,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.N1.L,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.N1.R,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.N2.L,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Fold.N2.R,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Foot land,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Foot land.001,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Foot land.002,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Foot land.003,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Graduations,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Graphite,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Graphite.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Grip carving,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Grip carving.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Grip carving.002,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Grip carving.003,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Grip carving.004,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Grip carving.005,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Haft grip,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Haft grip.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Haft grip.002,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Haft grip.003,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Haft rest,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Handle ring.Bench.1,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Handle ring.Bench.2,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,12   /   warm ivory
+Handle ring.Bench.3,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Handle.Bench.1,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,15   /   measuring tools
+Handle.Bench.2,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Handle.Bench.3,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Hem.Base.L,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.Base.R,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.F1.L,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.F1.R,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.F2.L,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.F2.R,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.N1.L,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.N1.R,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.N2.L,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hem.N2.R,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Hex bit,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Hinge ear,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.001,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.002,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.003,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.004,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.005,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.006,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.007,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.008,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.009,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.010,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge ear.011,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge end.F.left,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.F.left.001,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.F.right,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.F.right.001,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.N.left,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.N.left.001,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.N.right,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge end.N.right.001,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Hinge foot,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.001,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.002,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.003,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.004,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.005,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.006,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.007,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.008,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.009,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.010,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hinge foot.011,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Hold-down,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Index,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.001,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.002,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.003,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.004,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.005,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Index.006,CURVE,09    Lower well tools,CHASSIS,,,07   /   phosphate
+Key caddy,MESH,07    Bench drivers,Bank.N2,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Key tip,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.left.-1,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.left.-2,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.left.0,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.left.1,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.left.2,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.right.-1,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.right.-2,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.right.0,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.right.1,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.F.right.2,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.left.-1,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.left.-2,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.left.0,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.left.1,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.left.2,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.right.-1,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.right.-2,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.right.0,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.right.1,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Knuckle.N.right.2,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Legend.10,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.11,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.12,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.13,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,11   /   signal orange
+Legend.14,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.15,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.16,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.7,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.8,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Legend.9,CURVE,06    7–16   /   hollow sockets,Bank.F2,,,12   /   warm ivory
+Lid pin.F.left,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Lid pin.F.right,MESH,04 • F2   /   flip lid,Bank.F2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Lid pin.N.left,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Lid pin.N.right,MESH,04 • N2   /   flip lid,Bank.N2,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Lid rail,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Lid rail.001,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Lid rail.002,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Lid rail.003,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Liner.Base,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,14   /   inlay
+Liner.F1,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,14   /   inlay
+Liner.F2,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,14   /   inlay
+Liner.N1,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,14   /   inlay
+Liner.N2,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,14   /   inlay
+Mallet core,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Mallet haft,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Mallet pad,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Mallet pad.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,12   /   warm ivory
+Measure arm,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Measure arm.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Measure arm.002,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Measure arm.003,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,10   /   oiled ash
+Measure arm.004,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,15   /   measuring tools
+Measure rivet,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Measure rivet.001,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Measure rivet.002,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Measure rivet.003,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Measure rivet.004,MESH,09    Lower well tools,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1.001,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1.002,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1.003,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1.004,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.F1.005,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Nut rim.N1,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Nut rim.N1.001,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Nut rim.N1.002,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Nut rim.N1.003,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Nut rim.N1.004,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Nut rim.N1.005,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Panel bore tool.Base.L,MESH,01    Fixed tool well,Cheek.Base.L,,,
+Panel bore tool.Base.R,MESH,01    Fixed tool well,Cheek.Base.R,,,
+Panel bore tool.F1.L,MESH,03 • F1   /   lower carrier,Cheek.F1.L,,,
+Panel bore tool.F1.R,MESH,03 • F1   /   lower carrier,Cheek.F1.R,,,
+Panel bore tool.F2.L,MESH,03 • F2   /   top carrier,Cheek.F2.L,,,
+Panel bore tool.F2.R,MESH,03 • F2   /   top carrier,Cheek.F2.R,,,
+Panel bore tool.N1.L,MESH,02 • N1   /   lower carrier,Cheek.N1.L,,,
+Panel bore tool.N1.R,MESH,02 • N1   /   lower carrier,Cheek.N1.R,,,
+Panel bore tool.N2.L,MESH,02 • N2   /   top carrier,Cheek.N2.L,,,
+Panel bore tool.N2.R,MESH,02 • N2   /   top carrier,Cheek.N2.R,,,
+Partition.F10,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Partition.F11,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Partition.F12,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Partition.N10,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Partition.N11,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Partition.N12,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,03   /   satin inside
+Pin.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Pin.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Plaque screw,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Plaque screw.001,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome
+Post base.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Post base.L.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Post base.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Post base.R.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Post bolt.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Post bolt.L.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Post bolt.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Post bolt.R.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Post washer.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Post washer.L.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Post washer.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Post washer.R.001,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Press.F1.L,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.F1.R,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.F2.L,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.F2.R,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.N1.L,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.N1.R,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.N2.L,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Press.N2.R,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Pressed mark,CURVE,01    Fixed tool well,CHASSIS,,,12   /   warm ivory
+Pressed rim.F,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Pressed rim.N,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,04   /   folded hems
+Pull bridge,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Pull bridge.001,MESH,04 • N2   /   flip lid,Cover.N,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Pull bridge.002,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Pull bridge.003,MESH,04 • F2   /   flip lid,Cover.F,BEVEL / WEIGHTED_NORMAL,,11   /   signal orange
+Register.F1,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+Register.N1,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,13   /   blackened grip
+SETUP,EMPTY,00    Controls,,,,
+Scrim,LIGHT,10    Atelier,,,,
+Shield,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Silk / fill,LIGHT,10    Atelier,,,,
+Silk / key,LIGHT,10    Atelier,,,,
+Silk / rim,LIGHT,10    Atelier,,,,
+Silk / strip,LIGHT,10    Atelier,,,,
+Skid foot,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,09   /   rubber feet
+Skid foot.001,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,09   /   rubber feet
+Skid foot.002,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,09   /   rubber feet
+Skid foot.003,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,09   /   rubber feet
+Sleeve.10,MESH,06    7–16   /   hollow sockets,Socket.10,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.11,MESH,06    7–16   /   hollow sockets,Socket.11,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.12,MESH,06    7–16   /   hollow sockets,Socket.12,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.13,MESH,06    7–16   /   hollow sockets,Socket.13,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.14,MESH,06    7–16   /   hollow sockets,Socket.14,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.15,MESH,06    7–16   /   hollow sockets,Socket.15,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.16,MESH,06    7–16   /   hollow sockets,Socket.16,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.7,MESH,06    7–16   /   hollow sockets,Socket.7,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.8,MESH,06    7–16   /   hollow sockets,Socket.8,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Sleeve.9,MESH,06    7–16   /   hollow sockets,Socket.9,BEVEL / WEIGHTED_NORMAL,,06   /   socket chrome / 07   /   phosphate
+Socket mark.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,,,07   /   phosphate
+Socket mark.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,,,07   /   phosphate
+Socket mark.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,,,07   /   phosphate
+Socket mark.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,,,07   /   phosphate
+Socket mark.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,,,07   /   phosphate
+Socket mark.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,,,07   /   phosphate
+Socket mark.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,,,07   /   phosphate
+Socket mark.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,,,07   /   phosphate
+Socket mark.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,,,07   /   phosphate
+Socket mark.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,,,07   /   phosphate
+Socket mark.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,,,07   /   phosphate
+Socket.10,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.11,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.12,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.13,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.14,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.15,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.16,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.7,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.8,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Socket.9,EMPTY,06    7–16   /   hollow sockets,Bank.F2,,,
+Spacer,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.001,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.002,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.003,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.004,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.005,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.006,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.007,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.008,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.009,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.010,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.011,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Spacer.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Spacer.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,07   /   phosphate
+Stack.F1,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.F1.001,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.F1.002,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.F1.003,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.F1.004,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.F1.005,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL / ARRAY,,08   /   brass
+Stack.N1,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stack.N1.001,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stack.N1.002,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stack.N1.003,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stack.N1.004,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stack.N1.005,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL / ARRAY,,05   /   brushed stainless
+Stem.Bench.1,MESH,07    Bench drivers,Bench.1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Stem.Bench.2,MESH,07    Bench drivers,Bench.2,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Stem.Bench.3,MESH,07    Bench drivers,Bench.3,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Stile axle bore.L,MESH,05    Carrying bridge,Stile.L,,,
+Stile axle bore.R,MESH,05    Carrying bridge,Stile.R,,,
+Stile ridge.L,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Stile ridge.R,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,01   /   enamel petrol blue
+Stile.L,MESH,05    Carrying bridge,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Stile.R,MESH,05    Carrying bridge,CHASSIS,BOOLEAN / BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Stop.-1,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Stop.1,MESH,05    Carrying bridge,CHASSIS,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Terminal,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.001,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.002,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.003,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.004,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.005,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.006,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.007,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.008,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.009,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.010,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.011,MESH,08    Small parts,Bank.N1,BEVEL / WEIGHTED_NORMAL,,05   /   brushed stainless
+Terminal.012,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.013,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.014,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.015,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.016,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.017,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.018,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.019,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.020,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.021,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.022,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Terminal.023,MESH,08    Small parts,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Track legend,MESH,06    7–16   /   hollow sockets,Bank.F2,BEVEL / WEIGHTED_NORMAL,,02   /   enamel midnight
+Two pin bores.F1.L.0,MESH,01    Fixed tool well,Arm.F1.L.0,,,
+Two pin bores.F1.L.1,MESH,01    Fixed tool well,Arm.F1.L.1,,,
+Two pin bores.F1.R.0,MESH,01    Fixed tool well,Arm.F1.R.0,,,
+Two pin bores.F1.R.1,MESH,01    Fixed tool well,Arm.F1.R.1,,,
+Two pin bores.F2.L.0,MESH,03 • F1   /   lower carrier,Arm.F2.L.0,,,
+Two pin bores.F2.L.1,MESH,03 • F1   /   lower carrier,Arm.F2.L.1,,,
+Two pin bores.F2.R.0,MESH,03 • F1   /   lower carrier,Arm.F2.R.0,,,
+Two pin bores.F2.R.1,MESH,03 • F1   /   lower carrier,Arm.F2.R.1,,,
+Two pin bores.N1.L.0,MESH,01    Fixed tool well,Arm.N1.L.0,,,
+Two pin bores.N1.L.1,MESH,01    Fixed tool well,Arm.N1.L.1,,,
+Two pin bores.N1.R.0,MESH,01    Fixed tool well,Arm.N1.R.0,,,
+Two pin bores.N1.R.1,MESH,01    Fixed tool well,Arm.N1.R.1,,,
+Two pin bores.N2.L.0,MESH,02 • N1   /   lower carrier,Arm.N2.L.0,,,
+Two pin bores.N2.L.1,MESH,02 • N1   /   lower carrier,Arm.N2.L.1,,,
+Two pin bores.N2.R.0,MESH,02 • N1   /   lower carrier,Arm.N2.R.0,,,
+Two pin bores.N2.R.1,MESH,02 • N1   /   lower carrier,Arm.N2.R.1,,,
+Washer.F1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.L.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.L.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.R.0.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F1.R.1.to,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.L.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.L.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.L.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.L.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.R.0.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.R.0.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.R.1.from,MESH,03 • F1   /   lower carrier,Bank.F1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.F2.R.1.to,MESH,03 • F2   /   top carrier,Bank.F2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.L.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.L.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.L.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.L.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.R.0.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.R.0.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.R.1.from,MESH,01    Fixed tool well,CHASSIS,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N1.R.1.to,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.L.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.L.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.L.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.L.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.R.0.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.R.0.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.R.1.from,MESH,02 • N1   /   lower carrier,Bank.N1,BEVEL / WEIGHTED_NORMAL,,08   /   brass
+Washer.N2.R.1.to,MESH,02 • N2   /   top carrier,Bank.N2,BEVEL / WEIGHTED_NORMAL,,08   /   brass

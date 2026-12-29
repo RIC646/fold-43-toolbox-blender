@@ -1,0 +1,164 @@
+"""FOLD 43 | run in an independent Blender process. No network, no saves or imports outside Blender."""
+import bpy,math,itertools
+from math import pi,cos,sin,sqrt,atan2,radians
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+from collections import Counter
+D=bpy.data;O=D.objects;V=bpy.context.view_layer;C=O['SETUP']
+DG=bpy.context.evaluated_depsgraph_get()
+inputs=['01_Spread','02_Near_lid','03_Far_lid','04_Socket_lift']
+old=[C[k] for k in inputs];stats=Counter(); gap=1000
+L=sqrt(64**2+52**2);A=atan2(64,52)
+def close(x,y,t=.006,why='measurement'):
+    assert abs(x-y)<=t,(why,round(x,6),round(y,6))
+def pose(q,n,f,s):
+    for k,v in zip(inputs,(q,n,f,s)):C[k]=float(v)
+    C.update_tag();V.update()
+def world(ob,y=0):return (ob.matrix_world @ Vector((0.,y/1000,0.)))*1000
+def ray(o,t,u):
+    stats['rays']+=1
+    return o.evaluated_get(DG).ray_cast(Vector(t)*.001,Vector(u),distance=.016)
+def bore(o,center,r):
+    # Actual evaluated mesh, after the hidden Boolean and bevel operations.
+    for z in [0,r-.07,r+.23]:
+        for k in range(8 if z else 1):
+            ok=ray(o,(-8,center[0]+z*cos(k*pi/4),center[1]+z*sin(k*pi/4)),(1,0,0))[0]
+            assert ok==(z>r),(o.name,center,z,ok,k)
+    stats['bore']+=1
+def pinline(key,j,bores=False):
+    arm=O['Arm.'+key];u=O['Pin.'+key+'.from'];v=O['Pin.'+key+'.to']
+    for yy,p in [(0,u),(L,v)]:
+        diff=world(arm,yy)-world(p)
+        close(math.hypot(diff.y,diff.z),0,why=key+' concentric')
+        close(abs(diff.x),2.50,why=key+' offset')
+        assert p.parent==O['CHASSIS'] or p.parent.name.startswith('Bank.')
+        stats['pivots']+=1
+        if bores:
+            bore(arm,(yy,0.),3.25)
+            group='Base' if p.parent==O['CHASSIS'] else p.parent.name.split('.')[1]
+            face=O['Cheek.'+group+'.'+key.split('.')[1]]
+            bore(face,((p.location.y-face.location.y)*1000,-face.location.z*1000),3.15)
+    close((world(u)-world(v)).length,L,why='link length')
+    return arm
+def check_socket(f,s):
+    ob=O['Socket.13']
+    rel=O['Bank.F2'].matrix_world.inverted() @ O['Sleeve.13'].matrix_world
+    close(rel.translation.z*1000,-14.5+(s if f>=88 else 0),why='lid / extraction')
+    close(rel.translation.x*1000,55.5,why='socket centered X')
+    close(rel.translation.y*1000,0,why='socket centered Y')
+    assert ob.parent==O['Bank.F2']
+def check_row():
+    for k in range(7,17):
+        tube=O['Sleeve.'+str(k)]
+        assert not ray(tube,(0,0,-1),(0,0,1))[0]
+        for t,N,flat in [(23,6,k+.25),(5,4,6.58)]:
+            for i in range(N):
+                a=2*pi*i/N
+                ok,hit,*_=ray(tube,(0,0,t),(cos(a),sin(a),0))
+                assert ok,(k,t)
+                close(math.hypot(hit.x,hit.y)*2000,flat,.02,'across flats')
+        holder=O['Clip.'+str(k)]
+        ok,p,*_=ray(holder,(0,0,0),(1,0,0))
+        ok2,q,*_=ray(tube,(15,0,4),(-1,0,0))
+        assert ok and ok2
+        close((p.x-q.x)*1000,.33,.014,'holder radial gap')
+        stats['socket']+=1
+def controls(q,n,f,s,bores=False):
+    global gap
+    theta=(q/50-1)*A;d=64+L*sin(theta);rise=L*cos(theta)
+    for sg,bank,angle in [(-1,'N',n),(1,'F',f)]:
+        lid=O['Cover.'+bank]
+        close(lid.rotation_euler.x,-sg*radians(angle),.0001,'hinge angle')
+        for j in [1,2]:
+            tag=bank+str(j);p=O['Bank.'+tag];u=world(p)
+            close(u.y,sg*(56.5+j*d),why=tag+' Y')
+            close(u.z,72+j*rise,why=tag+' Z')
+            close(u.x,0,why=tag+' X')
+            close(max(abs(a) for a in p.matrix_world.to_euler()),0,.0001,'level')
+            lower='Base' if j==1 else bank+'1'
+            floor=O['Deck.'+tag];edge=O['Cheek.'+lower+'.R']
+            dist=world(floor).z-floor.dimensions.z*500-world(edge).z-edge.dimensions.z*500
+            assert dist>=2.994,(tag,dist)
+            gap=min(gap,dist)
+            for end in ['L','R']:
+                for k in ['0','1']:pinline(tag+'.'+end+'.'+k,j,bores)
+    check_socket(f,s)
+    stats['pose']+=1
+def bvh(ob):
+    e=ob.evaluated_get(DG);w=e.matrix_world
+    v=[w @ x.co for x in e.data.vertices]
+    return BVHTree.FromPolygons(v,[list(p.vertices)for p in e.data.polygons])
+def pairs(q):
+    for end in ('L','R'):
+        pieces=[O['Arm.'+b+j+'.'+end+'.'+k] for b in 'NF' for j in '12' for k in '01']
+        t={o:bvh(o) for o in pieces}
+        for a,b in itertools.combinations(pieces,2):
+            assert not t[a].overlap(t[b]),(q,a.name,b.name)
+            stats['link_pairs']+=1
+def hinged():
+    for b in 'NF':
+        for side in ['left','right']:
+            key=b+'.'+side;peg=O['Lid pin.'+key]
+            for j in range(-2,3):
+                ob=O['Knuckle.'+key+'.'+str(j)]
+                delta=world(ob)-world(peg)
+                close(math.hypot(delta.y,delta.z),0,why='hinge')
+                close(delta.x,12.95*j,why='knuckle pitch')
+                bore(ob,(0.,0.),1.63)
+                close(peg.dimensions.y*500,1.485)
+def lids():
+    # Both lids, fixed rail and handle. Check sheet vs its own knuckles and the handle.
+    bars=[bvh(O[k]) for k in ['Beech grip','Bridge axle']]
+    sheets=[bvh(O['Cover sheet.'+k]) for k in 'NF']
+    assert not sheets[0].overlap(sheets[1]),'covers intersect'
+    stats['lid_pairs']+=1
+    for k,sheet in zip('NF',sheets):
+        for bar in bars:
+            assert not sheet.overlap(bar),'bridge hit'
+            stats['lid_pairs']+=1
+        for side in ('left','right'):
+            for j in (-2,0,2):
+                name='Knuckle.'+k+'.'+side+'.'+str(j)
+                assert not sheet.overlap(bvh(O[name])),name
+                stats['lid_pairs']+=1
+def reject(label,begin,end,test):
+    try:
+        begin();V.update()
+        try:test()
+        except AssertionError as e:
+            print('REJECTED',label,e);return
+        raise RuntimeError('missed fault '+label)
+    finally:end();V.update()
+def move(name,idx,delta,test):
+    obj=O[name];was=tuple(obj.location);v=list(was);v[idx]+=delta/1000
+    reject(name,lambda:setattr(obj,'location',v),lambda:setattr(obj,'location',was),test)
+def run():
+    assert not D.actions and not D.libraries and not D.texts and not bpy.utils.blend_paths()
+    assert len([o for o in O if o.type=='CAMERA'])==5
+    for o in O:
+        if o.animation_data:
+            for f in o.animation_data.drivers:
+                assert f.driver.is_valid and not f.mute,o.name
+    for q in range(101):
+        n=2.45*q;f=245.-2.45*q
+        pose(q,n,f,53)
+        controls(q,n,f,53,q in (0,50,100));pairs(q)
+        if q in (0,50,100):hinged()
+    for a in [0.,12.,30.,56.,80.,87.99,88.,90.,130.,180.,220.,245.]:
+        for q in (0,50,100):
+            pose(q,a,a,36);controls(q,a,a,36);lids()
+    pose(0,0,0,0);check_row()
+    print('BASELINE',dict(stats),'min vertical deck clearance',round(gap,5))
+    move('Pin.N1.R.0.to',1,.55,lambda:pinline('N1.R.0',1))
+    move('Knuckle.F.left.1',2,.37,hinged)
+    cut=O['Arm.F2.L.1'].modifiers[0]
+    assert cut.type=='BOOLEAN'
+    reject('blocked arm',lambda:setattr(cut,'show_viewport',False),lambda:setattr(cut,'show_viewport',True),lambda:bore(O['Arm.F2.L.1'],(0.,0.),3.25))
+    move('Sleeve.13',0,.6,lambda:check_socket(0,0))
+    pose(0,0,0,42)
+    socket=O['Socket.13'];fd=socket.animation_data.drivers[0].driver;expr=fd.expression
+    reject('missing lid guard',lambda:setattr(fd,'expression','-.0145+.001*s'),lambda:setattr(fd,'expression',expr),lambda:check_socket(0,42))
+    pose(100,245,245,53);controls(100,245,245,53,True)
+    print('FOLD PASS / 137 poses and 5 negative controls')
+try:run()
+finally:pose(*old)
